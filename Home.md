@@ -73,15 +73,15 @@ Button     | Note
 `CMS.B47`  | In use
 `CMS.B48`  | In use
 `CMS.B49`  | In use
-`CMS.B50`  | Avoid
+`CMS.B50`  | In use
 `CMS.B51`  | Avoid
 `CMS.B52`  | Unlikely to be used unless a lot of view/head-look/OR options are added
 `CMS.B53`  | In use
 `CMS.B54`  | Avoid
 `CMS.B55`  | In use
-`CMS.B56`  | Avoid
+`CMS.B56`  | In use
 `CMS.B57`  | In use
-`CMS.B58`  | Avoid
+`CMS.B58`  | In use
 `CMS.B59`  | Avoid
 `CMS.B60`  | Unlikely to be used unless a lot of view/head-look/OR options are added
 `CMS.B61`  | In use
@@ -95,7 +95,7 @@ Button     | Note
 `CMS.B69`  | In use
 `CMS.B70`  | Avoid
 `CMS.B71`  | In use
-`CMS.B72`  | Avoid
+`CMS.B72`  | In use
 `CMS.B73`  | In use
 `CMS.B74`  | In use
 `CMS.B75`  | In use
@@ -103,7 +103,7 @@ Button     | Note
 `CMS.B77`  | In use
 `CMS.B78`  | Avoid
 `CMS.B79`  | Avoid
-`CMS.B80`  | Avoid
+`CMS.B80`  | In use
 `CMS.B81`  | In use
 `CMS.B82`  | In use
 `CMS.B83`  | Avoid
