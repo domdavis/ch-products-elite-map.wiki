@@ -94,7 +94,7 @@ Button     | Note
 `CMS.B68`  | Avoid
 `CMS.B69`  | In use
 `CMS.B70`  | Avoid
-`CMS.B71`  | In use
+`CMS.B71`  | Avoid
 `CMS.B72`  | In use
 `CMS.B73`  | In use
 `CMS.B74`  | In use
