@@ -1,5 +1,7 @@
 # CMS Scripting
 
+_**Note:** CMS scripting notes are now distributed with the release. This list is deprecated and will be removed in the future_
+
 The latest version of the maps have been written to be easily expandable should there be new keybindings that need to be mapped. As a result all 128 CMS buttons are considered reserved, although not all 128 are mapped. In addition the first 48 CMS Axis are considered reserved, and you should avoid using them.
 
 Since this can be rather limiting the following is breakdown of how likely unmapped axis and buttons are to be used.
